@@ -187,6 +187,6 @@ td {
 </html>
 ```
 # OUTPUT
-![alt text](4.1.png)
+![Timetable Output](time_table/4.1.png)git status
 # RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
