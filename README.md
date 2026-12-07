@@ -24,6 +24,7 @@ Execute the program using runserver command.
 
 # PROGRAM
 ```
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -37,6 +38,7 @@ body {
     padding: 12px;
 }
 
+
 .page {
     max-width: 900px;
     margin: auto;
@@ -44,10 +46,12 @@ body {
     padding: 20px;
 }
 
+
 h1 {
     text-align: center;
     font-size: 22px;
 }
+
 
 table {
     width: 100%;
@@ -55,11 +59,13 @@ table {
     text-align: center;
 }
 
+
 th {
     background: #ffff33;
     border: 2px solid #555;
     padding: 12px;
 }
+
 
 td {
     background: #00e5ee;
@@ -69,11 +75,22 @@ td {
 </style>
 <body>
 
+<!-- Saveetha College Logo -->
+
+<div align="center">
+    <img src="./logo.png"
+         width="750"
+         height="110"
+         alt="Saveetha Engineering College Logo">
+</div>
+
     <h1>SLOT TIME TABLE - SUNDAR K</h1>
+
 
 <div class="page">
 <div class="wrap">
 <table class="slot">
+
 
 <tr>
 <th>Day/Time</th>
@@ -86,6 +103,7 @@ td {
 <th>Sunday</th>
 </tr>
 
+
 <tr>
 <td class="time">8:00–9:30 AM</td>
 <td>FREE SLOT</td>
@@ -97,6 +115,7 @@ td {
 <td class="holiday" rowspan="7"><div>HOLIDAY</div></td>
 </tr>
 
+
 <tr>
 <td class="time">9:44–11:14 AM</td>
 <td>FWAD</td>
@@ -106,6 +125,7 @@ td {
 <td>CN</td>
 <td>MENTOR MEET</td>
 </tr>
+
 
 <tr>
 <td class="time">11:14 AM–12:44 PM</td>
@@ -117,10 +137,12 @@ td {
 <td>-</td>
 </tr>
 
+
 <tr>
 <td class="time">12:44–1:15 PM</td>
 <td colspan="6" class="lunch">L U N C H</td>
 </tr>
+
 
 <tr>
 <td class="time">1:15–2:44 PM</td>
@@ -132,6 +154,7 @@ td {
 <td>-</td>
 </tr>
 
+
 <tr>
 <td class="time">2:44–3:00 PM</td>
 <td>FWAD</td>
@@ -141,6 +164,7 @@ td {
 <td>-</td>
 <td>FWAD</td>
 </tr>
+
 
 <tr>
 <td class="time">3:00–4:30 PM</td>
@@ -152,10 +176,12 @@ td {
 <td>-</td>
 </tr>
 
+
 </table>
 </div>
 </div>
 <h2>SUBJECT DETAILS</h2>
+
 
 <table>
     <tr>
@@ -164,17 +190,20 @@ td {
         <th>Subject Name</th>
     </tr>
 
+
     <tr>
         <td>1</td>
         <td>19CS405</td>
         <td>OPERATING SYSTEM</td>
     </tr>
 
+
     <tr>
         <td>2</td>
         <td>19CS406</td>
         <td>COMPUTER NETWORKS</td>
     </tr>
+
 
     <tr>
         <td>3</td>
@@ -183,10 +212,13 @@ td {
     </tr>
 </table>
 
+
 </body>
 </html>
+
 ```
 # OUTPUT
-![Timetable Output](time_table/4.1.png)git status
+
+![alt text](<Screenshot 2026-12-07 104928.png>)
 # RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
